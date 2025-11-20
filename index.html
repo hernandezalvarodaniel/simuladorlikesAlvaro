@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Red social</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="wrap">
+    <h1>Publicar </h1>
+
+    <form id="form" class="form" autocomplete="off">
+      <input id="title" type="text" placeholder="Título" />
+      <textarea id="text" rows="3" placeholder="Contenido"></textarea>
+
+      <label class="file-label">
+        <input id="file" type="file" accept="image/*" />
+        Subir foto
+      </label>
+
+      <div id="preview" class="preview" aria-hidden="true"></div>
+
+      <button type="submit" class="btn">Publicar</button>
+    </form>
+
+    <section>
+      <h2>Feed</h2>
+      <div id="feed" class="feed"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
